@@ -19,10 +19,11 @@ if (localStorage.getItem("theme") !== "light") {
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" aria-label="Main navigation">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">Rachana Sharma</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <a class="navbar-brand" href="#home">Rachana Sharma</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
@@ -31,41 +32,43 @@ if (localStorage.getItem("theme") !== "light") {
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item"><button class="btn btn-light" id="darkModeToggle">🌙</button></li>
+          <li class="nav-item"><button class="btn btn-light" id="darkModeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="header text-center">
+  <main id="main-content">
+  <header class="header" id="home">
     <div class="header-screen">
-      <h1>Hello! I'm <span>Rachana Sharma</span></h1>
-      <p><span id="element"></span> <img src="files/pngegg.png" alt="Icon" class="btn-icon"> </p> <a href="#projects"
-        class="btn btn-outline-light"><b>View My Work</b></a>
-
-      <div class="social-icons mt-3 d-flex justify-content-center gap-4">
-        <div class="text-center">
-          <a href="https://github.com/RachuSharma" target="_blank">
-            <i class="fa-brands fa-github fa-2x"></i>
-          </a>
-          <div class="mt-1">GitHub</div>
+      <div class="hero-copy">
+        <p class="hero-kicker"><span></span> SOFTWARE ENGINEERING STUDENT · DENMARK</p>
+        <h1>Hello, I'm<br><span>Rachana Sharma.</span></h1>
+        <p class="hero-description">
+          I build thoughtful, responsive web experiences and enjoy turning ideas into useful software.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-outline-light"><b>Explore my work <span aria-hidden="true">↗</span></b></a>
+          <a href="#contact" class="hero-contact-link">Let's connect</a>
         </div>
-        <div class="text-center">
-          <a href="https://www.linkedin.com/in/rachusharma/" target="_blank">
-            <i class="fa-brands fa-linkedin fa-2x"></i>
+        <div class="social-icons hero-socials">
+          <a href="https://github.com/RachuSharma" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github fa-lg"></i><span>GitHub</span>
           </a>
-          <div class="mt-1">LinkedIn</div>
-        </div>
-        <div class="text-center">
-          <a href="mailto:rachana.sharma9754@gmail.com">
-            <i class="fa-solid fa-envelope fa-2x"></i>
+          <a href="https://www.linkedin.com/in/rachusharma/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin fa-lg"></i><span>LinkedIn</span>
           </a>
-          <div class="mt-1">Email</div>
+          <a href="mailto:rachana.sharma9754@gmail.com" aria-label="Email">
+            <i class="fa-solid fa-envelope fa-lg"></i><span>Email</span>
+          </a>
         </div>
       </div>
-
-
-
+      <div class="hero-portrait">
+        <div class="hero-portrait-halo"></div>
+        <img src="files/rachana.png" alt="Rachana Sharma">
+        <div class="hero-portrait-badge"><span>✦</span> Software Technology<br>VIA University College</div>
+      </div>
+      <a class="hero-scroll" href="#about"><span>↓</span> SCROLL TO EXPLORE</a>
     </div>
   </header>
 
@@ -75,7 +78,7 @@ if (localStorage.getItem("theme") !== "light") {
       <div class="row align-items-center">
         <!-- Profile Image -->
         <div class="col-md-4 text-center">
-          <img src="files/rachana.png" alt="Rachana Sharma" class="profile-img">
+          <img src="files/rachana1.jpeg" alt="Rachana Sharma in a professional portrait" class="profile-img">
         </div>
 
         <!-- About Me Text -->
@@ -83,14 +86,15 @@ if (localStorage.getItem("theme") !== "light") {
           <h2>About Me</h2>
           <p>
             I am a Software Engineering student at VIA University College, Denmark,
-            with a strong interest in full-stack web development and user interface design.
-            I enjoy turning complex requirements into simple, intuitive applications.
+            graduating in January 2027. I enjoy turning real-world requirements into
+            clear, responsive web applications.
           </p>
 
           <p>
-            I have experience developing web applications using Java, C#, Blazor, React and PostgreSQL.
-            My main focus is frontend development, where I design responsive interfaces,
-            manage application state, and integrate APIs to create smooth user experiences.
+            During my frontend development internship at ClearSky Imagery, I worked with
+            React, Next.js, JavaScript and Tailwind CSS, building reusable components and
+            improving responsive interfaces. I also have experience with Java, C#, Blazor
+            and PostgreSQL.
           </p>
 
           <p>
@@ -156,6 +160,17 @@ if (localStorage.getItem("theme") !== "light") {
 
       <div class="col-md-6 d-flex">
         <div class="project h-100">
+          <h3>M5 Metro Project Portal</h3>
+          <p>
+            Bachelor project developing a web portal for project information, dashboards
+            and GIS map views in collaboration with Metro.
+          </p>
+          <p><strong>Key Work:</strong> Responsive TypeScript components, navigation and ArcGIS maps</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 d-flex">
+        <div class="project h-100">
           <h3>Portfolio Website</h3>
           <p>
             Personal portfolio website presenting projects, technical skills and contact information.
@@ -165,21 +180,6 @@ if (localStorage.getItem("theme") !== "light") {
           <a href="https://rachusharma.github.io/Portfolio/" target="_blank">Live Site</a>
           <i class="fa-brands fa-github fa-1x"></i>
           <a href="https://github.com/RachuSharma/Portfolio" target="_blank">GitHub</a>
-        </div>
-      </div>
-
-
-      <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>Linktree-Inspired Social Media Website</h3>
-          <p>
-            Developed a React single-page application for managing personal social links
-            with reusable components and dynamic rendering.
-          </p>
-          <p><strong>Key Work:</strong> Component architecture, props handling, layout styling</p>
-          <a href="https://rachusharma.github.io/SocialMediaWebsite/" target="_blank">Live Site</a>
-          <i class="fa-brands fa-github fa-1x"></i>
-          <a href="https://github.com/RachuSharma/SocialMediaApp" target="_blank">GitHub</a>
         </div>
       </div>
 
@@ -243,10 +243,9 @@ if (localStorage.getItem("theme") !== "light") {
 
     </div>
   </section>
+  </main>
 
-  </section>
-
-  <section id="contact" class="contact-section py-5">
+  <footer id="contact" class="contact-section py-5">
     <div class="container text-center">
       <h2>Contact Me</h2>
       <p>I am open to junior developer opportunities and collaboration.</p>
@@ -260,7 +259,7 @@ if (localStorage.getItem("theme") !== "light") {
 
       <p><a href="files/Rachana-CV.pdf" download class="btn btn-light">Download Resume</a></p>
     </div>
-  </section>
+  </footer>
 
 
 
