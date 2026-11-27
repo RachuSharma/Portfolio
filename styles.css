@@ -420,3 +420,204 @@ body.dark-mode { background: var(--page); color: var(--text); }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* ===== Additions: tags, experience, skills, projects, hero CV ===== */
+
+/* Tags */
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.tag-list li {
+    padding: 4px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface-soft);
+    color: var(--accent-strong);
+    font-size: .78rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+.dark-mode .tag-list li {
+    border-color: rgba(255, 204, 0, .25);
+    background: rgba(255, 204, 0, .1);
+    color: #ffcc00;
+}
+
+/* Experience */
+.experience-section { background: var(--surface-soft); color: var(--text); }
+.dark-mode .experience-section { background: var(--page); }
+.experience-card {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 28px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent-strong);
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    text-align: left;
+}
+.dark-mode .experience-card { border-left-color: #ffcc00; }
+.experience-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--muted);
+    font-size: .85rem;
+}
+.experience-date { color: var(--text); font-weight: 700; }
+.experience-body h3 { margin: 0 0 2px; }
+.experience-company { margin: 0 0 14px; color: var(--accent-strong); font-weight: 600; }
+.dark-mode .experience-company { color: #ffcc00; }
+.experience-points {
+    margin: 0 0 18px;
+    padding-left: 1.1rem;
+    color: var(--muted);
+    font-size: .93rem;
+    line-height: 1.8;
+}
+
+/* Skills, tag version */
+.skill-box h3 { margin-bottom: 14px; }
+.skills-extra { margin: 22px auto 0; max-width: 700px; color: #e1e8ff; font-size: .9rem; }
+
+/* Project cards with thumbnails */
+.project { padding: 0; overflow: hidden; }
+.project-thumb {
+    align-self: stretch;
+    margin: 0;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface-soft);
+}
+.project-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform .35s ease;
+}
+.project:hover .project-thumb img { transform: scale(1.03); }
+.project-thumb--private,
+.project-thumb--placeholder {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 8px;
+}
+.project-thumb--private { background: var(--hero); }
+.project-thumb--placeholder {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255, 204, 0, .14), transparent 45%),
+        var(--surface-soft);
+}
+.thumb-icon { color: var(--accent-strong); font-size: 1.9rem; }
+.thumb-text {
+    color: var(--muted);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+.project-thumb--private .thumb-icon,
+.dark-mode .thumb-icon { color: #ffcc00; }
+.project-thumb--private .thumb-text { color: #e1e8ff; }
+.dark-mode .project-thumb--placeholder {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255, 204, 0, .12), transparent 45%),
+        #0a2463;
+}
+.project-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 22px 24px 24px;
+}
+.project .project-label {
+    margin: 0 0 6px;
+    color: var(--accent-strong);
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.dark-mode .project .project-label { color: #ffcc00; }
+.project .tag-list { margin-bottom: 14px; }
+.project .project-note {
+    padding: 10px 12px;
+    border-left: 3px solid var(--accent-strong);
+    border-radius: 6px;
+    background: var(--surface-soft);
+    font-size: .82rem;
+}
+.dark-mode .project .project-note { border-left-color: #ffcc00; background: rgba(255, 255, 255, .05); }
+.project-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: auto; padding-top: 6px; }
+.project .project-links a { display: inline-flex; align-items: center; gap: 7px; margin: 0; padding: 0; }
+
+/* Hero CV button */
+.hero-actions .btn-cv {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    border: 1.5px solid rgba(255, 255, 255, .6);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--hero-text);
+    font-weight: 600;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.hero-actions .btn-cv:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, .12);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 767px) {
+    .experience-card { grid-template-columns: 1fr; gap: 12px; padding: 22px; }
+}
+
+/* Project groups and featured cards */
+.projects-group {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-align: left;
+    text-transform: uppercase;
+}
+.dark-mode .projects-group { color: #ffcc00; }
+@media (min-width: 768px) {
+    .project--featured { flex-direction: row; }
+    .project--featured .project-thumb {
+        flex: 0 0 44%;
+        aspect-ratio: auto;
+        min-height: 320px;
+        border-bottom: 0;
+        border-right: 1px solid var(--line);
+    }
+}
+
+/* Links inside project text */
+.project .inline-link {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+}
+.dark-mode .project .inline-link { color: #ffcc00; }

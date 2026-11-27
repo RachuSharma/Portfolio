@@ -29,6 +29,7 @@ if (localStorage.getItem("theme") !== "light") {
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
@@ -42,14 +43,18 @@ if (localStorage.getItem("theme") !== "light") {
   <header class="header" id="home">
     <div class="header-screen">
       <div class="hero-copy">
-        <p class="hero-kicker"><span></span> SOFTWARE ENGINEERING STUDENT · DENMARK</p>
+        <p class="hero-kicker"><span></span> UX/UI DESIGNER &amp; FRONTEND DEVELOPER · DENMARK</p>
         <h1>Hello, I'm<br><span>Rachana Sharma.</span></h1>
         <p class="hero-description">
-          I build thoughtful, responsive web experiences and enjoy turning ideas into useful software.
+          I design clear, usable interfaces and build them too: from watching how people work,
+          to prototypes and usability tests, to working code in React and TypeScript.
+          Open to full-time UX/UI, frontend and full-stack roles anywhere in Denmark from February 2027.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-outline-light"><b>Explore my work <span aria-hidden="true">↗</span></b></a>
-          <a href="#contact" class="hero-contact-link">Let's connect</a>
+          <a href="#projects" class="btn btn-outline-light"><b>View my work <span aria-hidden="true">↗</span></b></a>
+          <a href="assets/docs/Rachana-Sharma-CV.pdf" download class="btn btn-cv">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+          </a>
         </div>
         <div class="social-icons hero-socials">
           <a href="https://github.com/RachuSharma" target="_blank" rel="noreferrer" aria-label="GitHub">
@@ -65,7 +70,7 @@ if (localStorage.getItem("theme") !== "light") {
       </div>
       <div class="hero-portrait">
         <div class="hero-portrait-halo"></div>
-        <img src="files/rachana.png" alt="Rachana Sharma">
+        <img src="assets/images/profile-hero.png" alt="Rachana Sharma">
         <div class="hero-portrait-badge"><span>✦</span> Software Technology<br>VIA University College</div>
       </div>
       <a class="hero-scroll" href="#about"><span>↓</span> SCROLL TO EXPLORE</a>
@@ -78,40 +83,77 @@ if (localStorage.getItem("theme") !== "light") {
       <div class="row align-items-center">
         <!-- Profile Image -->
         <div class="col-md-4 text-center">
-          <img src="files/rachana1.jpeg" alt="Rachana Sharma in a professional portrait" class="profile-img">
+          <img src="assets/images/profile-about.jpeg" alt="Rachana Sharma in a professional portrait" class="profile-img">
         </div>
 
         <!-- About Me Text -->
         <div class="col-md-8">
           <h2>About Me</h2>
           <p>
-            I am a Software Engineering student at VIA University College, Denmark,
+            I am a Software Engineering student at VIA University College in Horsens, Denmark,
             graduating in January 2027. I enjoy turning real-world requirements into
-            clear, responsive web applications.
+            clear UX/UI designs and responsive web applications. Alongside software engineering, I have taken
+            courses in User Experience &amp; Usability, Innovation, Design and Entrepreneurship, and Digital Multimedia.
           </p>
 
           <p>
-            During my frontend development internship at ClearSky Imagery, I worked with
-            React, Next.js, JavaScript and Tailwind CSS, building reusable components and
-            improving responsive interfaces. I also have experience with Java, C#, Blazor
-            and PostgreSQL.
+            Before software, I studied nursing. It taught me to listen carefully, stay calm under pressure
+            and always think about the person on the other side of the screen. That's a big part of why
+            I care so much about UX/UI. I feel I belong in work that is made for people and how they feel,
+            and in technology, that place is UX/UI design.
           </p>
 
           <p>
-            I also worked with DevOps practices including Git workflows, version control,
-            and deployment processes during academic and project collaboration.
-            Currently I am expanding my knowledge in ERP systems (SAP, ABAP),
-            Digital Multimedia, and Cybersecurity fundamentals.
+            I want to work where design meets code: understanding the people who use a system,
+            designing the interface, and making sure it still works for them once it is built.
+            My developer background helps with that. I have worked professionally with React, Next.js
+            and Tailwind CSS, and I am comfortable across the stack with C#, Java and PostgreSQL.
           </p>
 
           <p>
-            Outside programming, I enjoy swimming, dancing, exploring cultures,
-            and creating digital content.
+            I speak Nepali (native), English and Hindi (proficient), and Danish and Japanese (conversational).
           </p>
 
-          <a href="#contact" class="btn btn-primary mt-3">Contact information</a>
+          <p>
+            Outside work, I enjoy yoga and meditation, swimming, dancing and exploring cultures.
+          </p>
+
+          <a href="#contact" class="btn btn-primary mt-3">Get in touch</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience-section py-5">
+    <div class="container">
+      <h2 class="text-center">Experience</h2>
+
+      <article class="experience-card">
+        <div class="experience-meta">
+          <span class="experience-date">Sep 2025 – Jan 2026</span>
+          <span>Aalborg, Denmark</span>
+          <span>Internship</span>
+        </div>
+
+        <div class="experience-body">
+          <h3>Frontend Development Intern</h3>
+          <p class="experience-company">ClearSky Imagery ApS</p>
+          <ul class="experience-points">
+            <li>Contributed to a production web application built with React, Next.js, JavaScript and Tailwind CSS.</li>
+            <li>Built reusable frontend components and improved responsive layouts.</li>
+            <li>Helped with API integration and frontend deployment on Cloudflare.</li>
+            <li>Worked with a team in an established codebase using Git and GitHub.</li>
+          </ul>
+          <ul class="tag-list">
+            <li>React</li>
+            <li>Next.js</li>
+            <li>JavaScript</li>
+            <li>Tailwind CSS</li>
+            <li>Cloudflare</li>
+            <li>Git</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -119,126 +161,166 @@ if (localStorage.getItem("theme") !== "light") {
     <div class="container">
       <h2>Skills</h2>
       <div class="row">
-        <!-- Frontend Skills -->
-        <div class="col-12 col-md-6 col-xl-6">
+
+        <div class="col-12 col-md-6 col-xl-4">
+          <div class="skill-box">
+            <h3>UX/UI Design</h3>
+            <ul class="tag-list">
+              <li>Problem discovery</li><li>Requirements gathering</li>
+              <li>User interviews</li><li>Personas</li><li>Usability testing (think-aloud)</li>
+              <li>Emotional design</li><li>Prototyping</li><li>Information architecture</li><li>Mobile-first design</li>
+              <li>Component design</li><li>Accessibility basics</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
+          <div class="skill-box">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>TypeScript</li><li>JavaScript</li><li>C#</li><li>Java</li><li>Python</li><li>SQL</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-xl-4">
           <div class="skill-box">
             <h3>Frontend</h3>
-            <p>React, TypeScript, Blazor, Bootstrap, Responsive Design, UI/UX Principles</p>
+            <ul class="tag-list">
+              <li>Angular</li><li>React</li><li>Next.js</li><li>Blazor</li><li>HTML</li><li>CSS</li>
+              <li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive design</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Backend Skills -->
-        <div class="col-12 col-md-6 col-xl-6">
+        <div class="col-12 col-md-6 col-xl-4">
           <div class="skill-box">
-            <h3>Backend</h3>
-            <p>Java, C#, REST APIs, PostgreSQL, SQL</p>
+            <h3>Backend &amp; Data</h3>
+            <ul class="tag-list">
+              <li>.NET</li><li>Spring Boot</li><li>REST APIs</li><li>PostgreSQL</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Tools & Methods -->
-        <div class="col-12 col-md-6 col-xl-6">
+        <div class="col-12 col-md-6 col-xl-4">
           <div class="skill-box">
-            <h3>Tools & Methods</h3>
-            <p>Git, GitHub, Agile Scrum, OOP, MVVM, Debugging, Testing</p>
+            <h3>Tools</h3>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li><li>Cloudflare</li>
+            </ul>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-xl-6">
+
+        <div class="col-12 col-md-6 col-xl-4">
           <div class="skill-box">
-            <h3>Other Knowledge</h3>
-            <p>DevOps basics, ERP (SAP/ABAP – learning), Cybersecurity fundamentals</p>
+            <h3>Ways of Working</h3>
+            <ul class="tag-list">
+              <li>Agile Scrum</li><li>OOP</li><li>MVVM</li><li>Testing</li><li>Debugging</li>
+            </ul>
           </div>
         </div>
 
       </div>
+      <p class="skills-extra">Also familiar with: Power BI, SAP ABAP, ERP systems and cybersecurity fundamentals.</p>
     </div>
   </section>
 
 
   <section id="projects" class="container text-center py-5">
     <h2>Projects</h2>
+    <!--
+      Screenshots: save them in assets/images/projects/ (about 1600x900) and replace a card's
+      <div class="project-thumb project-thumb--placeholder">...</div> with:
+      <figure class="project-thumb"><img src="assets/images/projects/NAME.png" alt="..." loading="lazy" width="1600" height="900"></figure>
+    -->
     <div class="row g-4">
 
-      <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>M5 Metro Project Portal</h3>
-          <p>
-            Bachelor project developing a web portal for project information, dashboards
-            and GIS map views in collaboration with Metro.
-          </p>
-          <p><strong>Key Work:</strong> Responsive TypeScript components, navigation and ArcGIS maps</p>
-        </div>
+      <div class="col-12">
+        <h3 class="projects-group">UX case study</h3>
       </div>
 
-      <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>Portfolio Website</h3>
-          <p>
-            Personal portfolio website presenting projects, technical skills and contact information.
-            Designed responsive layout and implemented dark mode functionality.
-          </p>
-          <p><strong>Key Work:</strong> Responsive design, DOM manipulation, UI structure</p>
-          <a href="https://rachusharma.github.io/Portfolio/" target="_blank">Live Site</a>
-          <i class="fa-brands fa-github fa-1x"></i>
-          <a href="https://github.com/RachuSharma/Portfolio" target="_blank">GitHub</a>
-        </div>
+      <!-- WedPlan: featured UX case study -->
+      <div class="col-12 d-flex">
+        <article class="project project--featured h-100">
+          <figure class="project-thumb">
+            <img src="assets/images/projects/wedplan.png" alt="WedPlan start screen where a couple enters their names, wedding date and budget" loading="lazy" width="1600" height="900">
+          </figure>
+          <div class="project-body">
+            <p class="project-label">UX &amp; Usability course · Solo · About 4 weeks</p>
+            <h3>WedPlan – Nepali Wedding Planner</h3>
+            <p>A mobile-first app that helps families plan a multi-day Nepali wedding. I ran the whole process on my own: interviews, personas, a working prototype and two rounds of think-aloud usability testing.</p>
+            <p><strong>Key decisions:</strong> I rebuilt the app around ceremonies after seeing that families think in ceremonies, not expenses. I added a guided first step when new users didn't know where to start, and moved hidden pages into a bottom bar for phones.</p>
+            <p><strong>Result:</strong> the first test round found 8 usability issues, all fixed before the second.</p>
+            <p><strong>Emotion:</strong> testing showed emotional reactions too. One tester was moved by the wedding poster, and a groom-to-be said the ritual lists made him feel relaxed.</p>
+            <ul class="tag-list"><li>User research</li><li>Usability testing</li><li>Prototyping</li><li>Mobile-first</li><li>HTML, CSS, JavaScript</li></ul>
+            <div class="project-links">
+              <a href="assets/docs/WedPlan-UX-case-study.pdf" target="_blank" rel="noreferrer"><i class="fa-solid fa-file-lines"></i> Read the case study</a>
+              <a href="https://rachusharma.github.io/WedPlan/" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live app</a>
+              <a href="https://github.com/RachuSharma/WedPlan" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
       </div>
 
-
-      <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>Pokédex Web App</h3>
-          <p>
-            Built a responsive React application that fetches Pokémon data from a public API,
-            supports routing, and displays detailed information in modal views.
-          </p>
-          <p><strong>Key Work:</strong> API integration, state management, routing</p>
-          <a href="https://rachusharma.github.io/pokedex/" target="_blank">Live Site</a>
-          <i class="fa-brands fa-github fa-1x"></i>
-          <a href="https://github.com/RachuSharma/pokedex" target="_blank">GitHub</a>
-        </div>
+      <!-- Metro: private client project -->
+      <div class="col-12 d-flex">
+        <article class="project project--featured h-100">
+          <div class="project-thumb project-thumb--private" aria-hidden="true">
+            <span class="thumb-icon"><i class="fa-solid fa-lock"></i></span>
+            <span class="thumb-text">Private client project</span>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Bachelor project · 2026 – 2027 · In progress</p>
+            <h3>M5 Metro Project Portal</h3>
+            <p>A web portal for <a class="inline-link" href="https://metroselskabet.dk/" target="_blank" rel="noreferrer">Metroselskabet</a> (the Copenhagen Metro company) that brings project information, dashboards and GIS map views together in one place.</p>
+            <p><strong>Design questions I work on:</strong> what people should see first, what can wait, and how to make the state of a project clear at a glance.</p>
+            <p><strong>My part:</strong> I turned the project's Assumptions Log from an Excel file into an interactive register with a detailed list view, a chart view, filters and filtered download. I also built the Carbon Model dashboard, with a clear warning when data is out of date, and designed the Overview and Project Information pages. We work as a team through pull requests in Metroselskabet's GitHub organisation.</p>
+            <ul class="tag-list"><li>Dashboards</li><li>Information design</li><li>Data visualisation</li><li>Angular</li><li>TypeScript</li></ul>
+            <p class="project-note">This is a client project, so the code and screenshots are not public. I'm happy to walk through my work and the decisions behind it in an interview.</p>
+          </div>
+        </article>
       </div>
 
-      <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>Restaurant Management System</h3>
-          <p>
-            Desktop application for managing restaurant reservations, orders and menu data
-            with persistent database storage.
-          </p>
-          <p><strong>Key Work:</strong> Database interaction, multi-layer architecture, JavaFX UI</p>
-          <a href="https://github.com/bibek344326-viaSTE/Project_RMS_SEP2" target="_blank">
-            <i class="fa-brands fa-github fa-1x"></i>
-            GitHub</a>
-        </div>
+      <div class="col-12">
+        <h3 class="projects-group">Development projects</h3>
       </div>
 
+      <!-- Portfolio -->
       <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>SEP1 - Bob The Builder</h3>
-          <p>
-            File and project management system developed for a construction workflow scenario
-            supporting structured data handling and user interaction.
-          </p>
-          <p><strong>Key Work:</strong> Object-oriented design, UI interaction, file handling</p>
-          <a href="https://github.com/Maria0603/SEP1_BosTheBuilder" target="_blank">
-            <i class="fa-brands fa-github fa-1x"></i>
-            GitHub</a>
-        </div>
+        <article class="project h-100">
+          <figure class="project-thumb">
+            <img src="assets/images/projects/portfolio.png" alt="This portfolio website in dark mode" loading="lazy" width="1600" height="900">
+          </figure>
+          <div class="project-body">
+            <p class="project-label">Own project</p>
+            <h3>Portfolio Website</h3>
+            <p>This site: a responsive personal portfolio with a dark mode that remembers your choice.</p>
+            <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+            <div class="project-links">
+              <a href="https://rachusharma.github.io/Portfolio/" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live site</a>
+              <a href="https://github.com/RachuSharma/Portfolio"target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
       </div>
 
+      <!-- Pokédex -->
       <div class="col-md-6 d-flex">
-        <div class="project h-100">
-          <h3>Inventory Management System</h3>
-          <p>A three-tier inventory system managing stock, suppliers, and orders.</p>
-          <p><strong>Technologies:</strong> Blazor, Java, PostgreSQL, C#</p>
-          <p>
-            Three-tier application for managing stock, suppliers and orders with database integration.
-          </p>
-          <p><strong>Key Work:</strong> Client-server communication, data persistence, Blazor frontend</p>
-          <a href="https://github.com/bibek344326-viaSTE/SEP3_REPO" target="_blank">
-            <i class="fa-brands fa-github fa-1x"></i>
-            GitHub</a>
-        </div>
+        <article class="project h-100">
+          <figure class="project-thumb">
+            <img src="assets/images/projects/pokedex.png" alt="Pokédex app home page with a grid of Pokémon cards" loading="lazy" width="1600" height="900">
+          </figure>
+          <div class="project-body">
+            <p class="project-label">Web development course</p>
+            <h3>Pokédex Web App</h3>
+            <p>A responsive React app that fetches data from PokéAPI, with routing, pagination, animations and modal detail views.</p>
+            <ul class="tag-list"><li>React</li><li>Vite</li><li>Bootstrap</li><li>REST API</li></ul>
+            <div class="project-links">
+              <a href="https://rachusharma.github.io/WEB2_Assignment2/" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live site</a>
+              <a href="https://github.com/RachuSharma/WEB2_Assignment2" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
       </div>
 
     </div>
@@ -248,23 +330,18 @@ if (localStorage.getItem("theme") !== "light") {
   <footer id="contact" class="contact-section py-5">
     <div class="container text-center">
       <h2>Contact Me</h2>
-      <p>I am open to junior developer opportunities and collaboration.</p>
+      <p>I'm open to full-time UX/UI design, frontend and full-stack roles anywhere in Denmark from February 2027.</p>
       <p>The best way to reach me is via email or LinkedIn.</p>
       <p>Email: <a href="mailto:rachana.sharma9754@gmail.com">rachana.sharma9754@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/rachusharma/" target="_blank">Rachana Sharma</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/rachusharma/" target="_blank" rel="noreferrer">Rachana Sharma</a></p>
 
-  
-
-
-
-      <p><a href="files/Rachana-CV.pdf" download class="btn btn-light">Download Resume</a></p>
+      <p><a href="assets/docs/Rachana-Sharma-CV.pdf" download class="btn btn-light">Download CV</a></p>
     </div>
   </footer>
 
 
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   <script src="scripts.js"></script>
 </body>
 
