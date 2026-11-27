@@ -203,6 +203,7 @@ section[id], footer[id] { scroll-margin-top: 82px; }
 .hero-portrait img {
     z-index: 1;
     width: min(300px, 72%);
+    height: auto;
     aspect-ratio: 1;
     border: 9px solid rgba(255,255,255,.72);
     border-radius: 50%;
@@ -588,6 +589,40 @@ body.dark-mode { background: var(--page); color: var(--text); }
 @media (max-width: 767px) {
     .experience-card { grid-template-columns: 1fr; gap: 12px; padding: 22px; }
 }
+
+/* About: How I work card */
+.about-section .about-text { max-width: 700px; }
+.how-i-work {
+    padding: 28px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+.how-i-work h3 { margin: 0 0 18px; }
+.work-steps { display: grid; gap: 18px; margin: 0; padding: 0; list-style: none; }
+.work-steps li { display: flex; gap: 14px; align-items: flex-start; }
+.work-steps strong { display: block; color: var(--text); font-size: 1rem; }
+.about-section .work-steps p { margin: 2px 0 0; font-size: .9rem; line-height: 1.6; }
+.step-icon {
+    display: grid;
+    flex: 0 0 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    color: var(--accent-strong);
+}
+.about-section .how-i-work-note {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--text);
+    font-size: .88rem;
+    font-style: italic;
+}
+.dark-mode .how-i-work { background: var(--surface); border-color: var(--line); }
+.dark-mode .step-icon { background: rgba(255, 255, 255, .06); color: #ffcc00; }
 
 /* Project groups and featured cards */
 .projects-group {

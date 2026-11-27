@@ -70,7 +70,7 @@ if (localStorage.getItem("theme") !== "light") {
       </div>
       <div class="hero-portrait">
         <div class="hero-portrait-halo"></div>
-        <img src="assets/images/profile-hero.png" alt="Rachana Sharma">
+        <img src="assets/images/profile-hero.jpg" alt="Rachana Sharma" width="800" height="1066">
         <div class="hero-portrait-badge"><span>✦</span> Software Technology<br>VIA University College</div>
       </div>
       <a class="hero-scroll" href="#about"><span>↓</span> SCROLL TO EXPLORE</a>
@@ -81,13 +81,8 @@ if (localStorage.getItem("theme") !== "light") {
   <section id="about" class="about-section py-5">
     <div class="container">
       <div class="row align-items-center">
-        <!-- Profile Image -->
-        <div class="col-md-4 text-center">
-          <img src="assets/images/profile-about.jpeg" alt="Rachana Sharma in a professional portrait" class="profile-img">
-        </div>
-
         <!-- About Me Text -->
-        <div class="col-md-8">
+        <div class="col-lg-7 about-text">
           <h2>About Me</h2>
           <p>
             I am a Software Engineering student at VIA University College in Horsens, Denmark,
@@ -119,6 +114,37 @@ if (localStorage.getItem("theme") !== "light") {
           </p>
 
           <a href="#contact" class="btn btn-primary mt-3">Get in touch</a>
+        </div>
+
+        <!-- How I work -->
+        <div class="col-lg-5">
+          <aside class="how-i-work" aria-labelledby="how-i-work-title">
+            <h3 id="how-i-work-title">How I work</h3>
+            <ol class="work-steps">
+              <li>
+                <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-eye"></i></span>
+                <div>
+                  <strong>Observe</strong>
+                  <p>I watch how people really use a system and notice where they hesitate or guess.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-pen-ruler"></i></span>
+                <div>
+                  <strong>Design &amp; test</strong>
+                  <p>I turn what I see into requirements and prototypes, then test them with real users.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+                <div>
+                  <strong>Build</strong>
+                  <p>I build it in code too, so the design still works for people once it is live.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="how-i-work-note">From nursing to software to UX: the person on the other side of the screen comes first.</p>
+          </aside>
         </div>
       </div>
     </div>
