@@ -43,12 +43,12 @@ if (localStorage.getItem("theme") !== "light") {
   <header class="header" id="home">
     <div class="header-screen">
       <div class="hero-copy">
-        <p class="hero-kicker"><span></span> UX/UI DESIGNER &amp; FRONTEND DEVELOPER · DENMARK</p>
+        <p class="hero-kicker"><span></span> FRONTEND DEVELOPER &amp; UX/UI DESIGNER · DENMARK</p>
         <h1>Hello, I'm<br><span>Rachana Sharma.</span></h1>
         <p class="hero-description">
-          <strong>Good design starts with the right question.</strong><br>
+          <strong>A frontend developer who designs with users in mind.</strong><br>
           I dig into the problem, design a clear solution,
-          test it with real people, and build it myself.<br>
+          test it with real people, and build it in code.<br>
           Available from February 2027.
         </p>
         <div class="hero-actions">
@@ -87,8 +87,8 @@ if (localStorage.getItem("theme") !== "light") {
           <h2>About Me</h2>
           <p>
             I am a Software Engineering student at VIA University College in Horsens, graduating in
-            January 2027, and I am moving into UX/UI design. I feel I belong in work that is made for
-            people and how they feel, and in technology, that place is UX/UI design.
+            January 2027. I build web applications with Angular, React, Next.js, TypeScript and .NET, and I care
+            most about the people who use them. That is why I combine frontend development with UX/UI design.
           </p>
 
           <p>
@@ -99,9 +99,9 @@ if (localStorage.getItem("theme") !== "light") {
           </p>
 
           <p>
-            My developer background is my second strength. During my frontend internship at
-            ClearSky Imagery, I built reusable components with React and Next.js. I know how a design
-            becomes working code, and I can talk with developers about what is realistic.
+            On the development side, I built reusable components with React and Next.js during my
+            frontend internship at ClearSky Imagery, and I now build an Angular portal for the Copenhagen
+            Metro in my bachelor project. I can take a feature from user research all the way to working code.
           </p>
 
           <p>
@@ -181,68 +181,82 @@ if (localStorage.getItem("theme") !== "light") {
   <section id="skills" class="skills-section text-center py-5">
     <div class="container">
       <h2>Skills</h2>
-      <div class="row">
+      <div class="row g-4 skills-grid">
 
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>UX/UI Design</h3>
+        <!-- Main skills: frontend and backend -->
+        <div class="col-12 col-lg-6">
+          <div class="skill-box skill-box--main">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-laptop-code"></i></span>
+              <div>
+                <h3>Frontend</h3>
+                <p class="skill-sub">Responsive, component-based web apps</p>
+              </div>
+            </div>
             <ul class="tag-list">
-              <li>Problem discovery</li><li>Requirements gathering</li>
-              <li>User interviews</li><li>Personas</li><li>Usability testing (think-aloud)</li>
-              <li>Emotional design</li><li>Prototyping</li><li>Information architecture</li><li>Mobile-first design</li>
-              <li>Component design</li><li>Accessibility basics</li>
+              <li class="tag-key">TypeScript</li><li class="tag-key">Angular</li><li class="tag-key">React</li><li class="tag-key">Next.js</li><li>JavaScript</li><li>Vue</li>
+              <li>Pinia</li><li>Blazor</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive design</li>
             </ul>
           </div>
         </div>
 
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>Languages</h3>
+        <div class="col-12 col-lg-6">
+          <div class="skill-box skill-box--main">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-server"></i></span>
+              <div>
+                <h3>Backend &amp; Data</h3>
+                <p class="skill-sub">APIs, real-time servers and databases</p>
+              </div>
+            </div>
             <ul class="tag-list">
-              <li>TypeScript</li><li>JavaScript</li><li>C#</li><li>Java</li><li>Python</li><li>SQL</li>
+              <li class="tag-key">C#</li><li class="tag-key">.NET</li><li>Java</li><li>Spring Boot</li><li>Node.js</li><li>Express</li><li>NestJS</li>
+              <li>Python</li><li>REST APIs</li><li>GraphQL (Apollo)</li><li>WebSockets</li><li>SQL</li><li>PostgreSQL</li>
             </ul>
           </div>
         </div>
 
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>Frontend</h3>
+        <!-- UX/UI -->
+        <div class="col-12">
+          <div class="skill-box skill-box--ux">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true"><i class="fa-solid fa-pen-ruler"></i></span>
+              <div>
+                <h3>UX/UI Design</h3>
+                <p class="skill-sub">From user research to tested designs</p>
+              </div>
+            </div>
             <ul class="tag-list">
-              <li>Angular</li><li>React</li><li>Next.js</li><li>Blazor</li><li>HTML</li><li>CSS</li>
-              <li>Tailwind CSS</li><li>Bootstrap</li><li>Responsive design</li>
+              <li>Problem discovery</li><li>Requirements gathering</li><li>User interviews</li><li>Personas</li>
+              <li>Usability testing (think-aloud)</li><li>Prototyping</li><li>Information architecture</li>
+              <li>Mobile-first design</li><li>Component design</li><li>Emotional design</li><li>Accessibility basics</li>
             </ul>
           </div>
         </div>
 
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>Backend &amp; Data</h3>
+        <!-- Supporting skills -->
+        <div class="col-12 col-md-6">
+          <div class="skill-box skill-box--small">
+            <h3><i class="fa-solid fa-toolbox" aria-hidden="true"></i> Tools &amp; Systems</h3>
             <ul class="tag-list">
-              <li>.NET</li><li>Spring Boot</li><li>REST APIs</li><li>PostgreSQL</li><li>Power BI</li>
+              <li>Git &amp; GitHub</li><li>Docker</li><li>GitHub Actions (CI/CD)</li><li>Vite</li><li>Cloudflare</li>
+              <li>Power BI</li><li>SAP ERP</li><li>ABAP</li>
             </ul>
           </div>
         </div>
 
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>Tools &amp; Systems</h3>
+        <div class="col-12 col-md-6">
+          <div class="skill-box skill-box--small">
+            <h3><i class="fa-solid fa-people-group" aria-hidden="true"></i> Ways of Working</h3>
             <ul class="tag-list">
-              <li>Git &amp; GitHub</li><li>Cloudflare</li><li>SAP ERP</li><li>ABAP</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-12 col-md-6 col-xl-4">
-          <div class="skill-box">
-            <h3>Ways of Working</h3>
-            <ul class="tag-list">
-              <li>Agile Scrum</li><li>OOP</li><li>MVVM</li><li>Testing</li><li>Debugging</li>
+              <li>Agile Scrum</li><li>OOP</li><li>Functional programming</li><li>MVVM</li>
+              <li>Unit testing (Jest)</li><li>Debugging</li>
             </ul>
           </div>
         </div>
 
       </div>
-      <p class="skills-extra">Also familiar with: Power BI, SAP ABAP, ERP systems and cybersecurity fundamentals.</p>
+      <p class="skills-extra">Also familiar with: ERP systems and cybersecurity fundamentals.</p>
     </div>
   </section>
 
@@ -257,7 +271,33 @@ if (localStorage.getItem("theme") !== "light") {
     <div class="row g-4">
 
       <div class="col-12">
-        <h3 class="projects-group">UX case study</h3>
+        <h3 class="projects-group">Featured projects</h3>
+      </div>
+
+      <!-- Metro: private client project -->
+      <div class="col-12 d-flex">
+        <article class="project project--featured h-100">
+          <div class="project-thumb project-thumb--private" aria-hidden="true">
+            <span class="thumb-icon"><i class="fa-solid fa-lock"></i></span>
+            <span class="thumb-text">Private client project</span>
+          </div>
+          <div class="project-body">
+            <p class="project-label">Bachelor project · 2026 – 2027 · In progress</p>
+            <h3>M5 Metro Project Portal</h3>
+            <p>A web portal for <a class="inline-link" href="https://metroselskabet.dk/" target="_blank" rel="noreferrer">Metroselskabet</a> (the Copenhagen Metro company) that brings project information, dashboards and GIS map views together in one place.</p>
+            <p><strong>Skills I use:</strong></p>
+            <ul class="project-points">
+              <li>Building a large Angular and TypeScript application with reusable components and signals</li>
+              <li>Integrating external systems: interactive maps (ArcGIS), Power BI dashboards and single sign-on</li>
+              <li>Turning complex data into clear, filterable views and charts</li>
+              <li>Working within a company design system to build responsive, consistent UI</li>
+              <li>Testing, CI pipelines and code review through pull requests in a team</li>
+              <li>Deciding what users should see first, so complex information is clear at a glance</li>
+            </ul>
+            <ul class="tag-list"><li>Angular</li><li>TypeScript</li><li>ArcGIS</li><li>Power BI</li><li>SSO</li><li>Vitest</li><li>GitHub Actions</li><li>Design system</li><li>Data visualisation</li></ul>
+            <p class="project-note">This is a client project, so the code and screenshots are not public. I'm happy to walk through my work and the decisions behind it in an interview.</p>
+          </div>
+        </article>
       </div>
 
       <!-- WedPlan: featured UX case study -->
@@ -283,27 +323,8 @@ if (localStorage.getItem("theme") !== "light") {
         </article>
       </div>
 
-      <!-- Metro: private client project -->
-      <div class="col-12 d-flex">
-        <article class="project project--featured h-100">
-          <div class="project-thumb project-thumb--private" aria-hidden="true">
-            <span class="thumb-icon"><i class="fa-solid fa-lock"></i></span>
-            <span class="thumb-text">Private client project</span>
-          </div>
-          <div class="project-body">
-            <p class="project-label">Bachelor project · 2026 – 2027 · In progress</p>
-            <h3>M5 Metro Project Portal</h3>
-            <p>A web portal for <a class="inline-link" href="https://metroselskabet.dk/" target="_blank" rel="noreferrer">Metroselskabet</a> (the Copenhagen Metro company) that brings project information, dashboards and GIS map views together in one place.</p>
-            <p><strong>Design questions I work on:</strong> what people should see first, what can wait, and how to make the state of a project clear at a glance.</p>
-            <p><strong>My part:</strong> I turned the project's Assumptions Log from an Excel file into an interactive register with a detailed list view, a chart view, filters and filtered download. I also integrated other systems into the portal, such as ArcGIS maps and the Carbon Model in Power BI, with a clear warning when data is out of date, and designed the Overview and Project Information pages. We work as a team through pull requests in Metroselskabet's GitHub organisation.</p>
-            <ul class="tag-list"><li>Dashboards</li><li>Information design</li><li>Data visualisation</li><li>System integration</li><li>Angular</li><li>TypeScript</li></ul>
-            <p class="project-note">This is a client project, so the code and screenshots are not public. I'm happy to walk through my work and the decisions behind it in an interview.</p>
-          </div>
-        </article>
-      </div>
-
       <div class="col-12">
-        <h3 class="projects-group">Development projects</h3>
+        <h3 class="projects-group">More projects</h3>
       </div>
 
       <!-- Portfolio -->

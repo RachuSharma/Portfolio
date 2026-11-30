@@ -656,3 +656,70 @@ body.dark-mode { background: var(--page); color: var(--text); }
     text-decoration-thickness: 1px;
 }
 .dark-mode .project .inline-link { color: #ffcc00; }
+
+/* ===== Skills: main / UX / supporting layout ===== */
+.skills-grid { max-width: 1100px; margin: 0 auto; }
+.skills-grid .skill-box { height: 100%; margin: 0; }
+.skills-grid .skill-box h3 { margin: 0; color: var(--text); }
+
+.skill-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.skill-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 1.3rem;
+}
+.skill-head h3 { font-size: 1.45rem; font-weight: 700; }
+.skills-grid .skill-sub { margin: 2px 0 0; color: var(--muted); font-size: .92rem; line-height: 1.4; }
+
+/* Main cards: frontend and backend */
+.skills-grid .skill-box--main { padding: 30px; border-top: 5px solid #ffcc00; }
+.skill-box--main .tag-list { gap: 10px; }
+.skill-box--main .tag-list li { padding: 6px 15px; font-size: .92rem; }
+
+/* UX/UI card */
+.skills-grid .skill-box--ux { padding: 26px 30px; border-top: 5px solid var(--accent); }
+.skill-box--ux .skill-icon { width: 44px; height: 44px; font-size: 1.1rem; }
+.skill-box--ux .skill-head h3 { font-size: 1.25rem; }
+.skill-box--ux .tag-list li { padding: 5px 13px; font-size: .86rem; }
+
+/* Supporting cards */
+.skill-box--small { padding: 22px 24px; }
+.skills-grid .skill-box--small h3 { margin-bottom: 14px; font-size: 1.05rem; font-weight: 700; }
+.skill-box--small h3 i { margin-right: 6px; color: var(--accent); }
+
+.skills-extra { margin-top: 28px; }
+
+.dark-mode .skill-icon { background: #ffcc00; color: #0a2463; }
+.dark-mode .skill-box--small h3 i { color: #ffcc00; }
+.dark-mode .skills-grid .skill-box--main { background: #0d2c78; }
+.dark-mode .skill-box--main .tag-list li { color: #ffe066; border-color: rgba(255, 204, 0, .4); }
+
+@media (max-width: 575px) {
+    .skills-grid .skill-box--main, .skills-grid .skill-box--ux { padding: 22px; }
+    .skill-head h3 { font-size: 1.25rem; }
+    .skill-box--main .tag-list li { font-size: .85rem; padding: 5px 12px; }
+}
+
+/* Bullet list inside project cards */
+.project-points { margin: 0 0 14px; padding-left: 1.1rem; text-align: left; }
+.project-points li { margin-bottom: 6px; line-height: 1.6; }
+.dark-mode .project-points li { color: var(--muted); }
+
+/* Core skills: highlighted tags */
+.skills-grid .tag-list li.tag-key {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #fff;
+}
+.dark-mode .skills-grid .tag-list li.tag-key {
+    border-color: #ffcc00;
+    background: #ffcc00;
+    color: #0a2463;
+}
